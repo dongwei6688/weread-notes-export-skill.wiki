@@ -14,22 +14,30 @@ export WEREAD_API_KEY=wrk-xxxxxxxx
 
 ## 2. 安装 Skill
 
+**推荐（跨平台，自动注册到 75+ Agent）：**
+
 ```bash
-git clone https://github.com/dongwei6688/weread-notes-export-skill \
-  ~/.hermes/skills/weread-notes-export
+npx skills add dongwei6688/weread-notes-export-skill
+```
+
+**手动安装：**
+
+```bash
+git clone https://github.com/dongwei6688/weread-notes-export-skill.git
+# 把克隆下来的目录放进 Agent 的 skills 目录即可
 ```
 
 ## 3. 导出笔记
 
 ```bash
 # 查看统计
-python3 ~/.hermes/skills/weread-notes-export/scripts/export_weread_notes.py --stats
+python3 scripts/export_weread_notes.py --stats
 
 # 导出一本书
-python3 ~/.hermes/skills/weread-notes-export/scripts/export_weread_notes.py --book "原则"
+python3 scripts/export_weread_notes.py --book "原则"
 
 # 导出全部
-python3 ~/.hermes/skills/weread-notes-export/scripts/export_weread_notes.py --all
+python3 scripts/export_weread_notes.py --all
 ```
 
 ## 配置
