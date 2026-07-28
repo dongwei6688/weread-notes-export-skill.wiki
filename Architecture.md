@@ -4,7 +4,7 @@
 
 ```
 weread-notes-export/
-├── SKILL.md                          # Hermes 技能清单
+├── SKILL.md                          # 技能定义
 ├── README.md                         # 使用说明
 ├── scripts/
 │   ├── export_weread_notes.py        # 🎯 核心导出引擎

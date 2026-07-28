@@ -3,3 +3,4 @@
 - [📄 输出格式](Output-Format)
 - [🏗️ 架构说明](Architecture)
 - [⏰ CRON 同步](CRON)
+- [📋 更新日志](Changelog)

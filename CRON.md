@@ -3,8 +3,8 @@
 ## crontab
 
 ```bash
-# 每天早上 7 点同步
-0 7 * * * cd ~/.hermes/skills/weread-notes-export/scripts && python3 daily_sync_weread.py
+# 每天早上 7 点同步（从 skill 目录运行）
+0 7 * * * cd /path/to/weread-notes-export && python3 scripts/daily_sync_weread.py
 ```
 
 ## Hermes cron
@@ -25,3 +25,4 @@ hermes cron create --schedule "0 7 * * *" \
 
 - `WEREAD_API_KEY` 需在 cron 环境中可用，建议写入脚本后 source 加载
 - 输出目录 `~/.weread-notes/` 不存在会自动创建
+- 通过 `npx skills add` 安装后，skill 实际路径为 `~/.agents/skills/weread-notes-export/`
